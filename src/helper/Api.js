@@ -18,7 +18,7 @@ class Api {
       this.api_url =
     process.env.NODE_ENV === "development"
         ? "http://localhost:4000/api"
-        : "https://pavithra-api.duckdns.org/api";
+        : "https://pavithra.delicod.com/api";
 
         // this.api_url = process.env.NODE_ENV === "development" ? "http://localhost:4000/api" : `http://localhost:4000/api`;
     }
